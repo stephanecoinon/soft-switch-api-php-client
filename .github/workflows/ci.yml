@@ -29,6 +29,8 @@ jobs:
 
     - name: Install dependencies
       run: composer update --prefer-dist --no-interaction --prefer-stable --no-suggest
+      env:
+        COMPOSER_NO_AUDIT: 1
 
     - name: Create .env file
       run: |
